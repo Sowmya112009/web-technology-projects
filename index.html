@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>maths speed challenge</title>
+    <link rel="stylesheet" href="./CSS.css" >
+
+</head>
+<body>
+
+    <h1>Maths Speed Challenge</h1>
+
+    <p>Test your maths speed!</p>
+<select id="levelSelect">
+    <option value="10">Easy Level</option>
+    <option value="50">Medium Level</option>
+    <option value="100">Hard Level</option>
+</select>
+
+    
+    <h2 id="timer">Time: 30s</h2>
+    <h2 id="question">Press Start Game</h2>
+    <input type="number" id="answer" placeholder="Enter your answer">
+
+    <button onclick="startGame()">Start Game</button>
+
+
+    <button onclick="checkAnswer()">Submit</button>
+
+    <h2 id="score">Score: 0</h2>
+
+    <script src="./style.js" defer></script>
+
+</body>
+</html>
